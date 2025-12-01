@@ -1,0 +1,82 @@
+﻿<Window x:Class="kwiz.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Квиз" Width="900" Height="600">
+
+    <Grid Margin="20">
+        <UniformGrid Rows="1" Columns="3">
+
+            <StackPanel>
+                <TextBlock Text="1. Столица Франции?" Margin="0,4"/>
+                <RadioButton x:Name="q1_1" Content="Париж" GroupName="v1"/>
+                <RadioButton x:Name="q1_2" Content="Лион" GroupName="v1"/>
+
+                <TextBlock Text="2. 2 + 2 = ?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q2_1" Content="3" GroupName="v2"/>
+                <RadioButton x:Name="q2_2" Content="4" GroupName="v2"/>
+
+                <TextBlock Text="3. Третья планета от Солнца?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q3_1" Content="Земля" GroupName="v3"/>
+                <RadioButton x:Name="q3_2" Content="Марс" GroupName="v3"/>
+
+                <TextBlock Text="4. Самый большой океан?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q4_1" Content="Тихий" GroupName="v4"/>
+                <RadioButton x:Name="q4_2" Content="Атлантический" GroupName="v4"/>
+
+                <TextBlock Text="5. Автор «Война и мир»?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q5_1" Content="Толстой" GroupName="v5"/>
+                <RadioButton x:Name="q5_2" Content="Гоголь" GroupName="v5"/>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBlock Text="6. Градусов в прямом угле?" Margin="0,4"/>
+                <RadioButton x:Name="q6_1" Content="90" GroupName="v6"/>
+                <RadioButton x:Name="q6_2" Content="120" GroupName="v6"/>
+
+                <TextBlock Text="7. Наша галактика?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q7_1" Content="Млечный путь" GroupName="v7"/>
+                <RadioButton x:Name="q7_2" Content="Андромеда" GroupName="v7"/>
+
+                <TextBlock Text="8. Начало Второй мировой?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q8_1" Content="1939" GroupName="v8"/>
+                <RadioButton x:Name="q8_2" Content="1941" GroupName="v8"/>
+
+                <TextBlock Text="9. Самая длинная река?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q9_1" Content="Нил" GroupName="v9"/>
+                <RadioButton x:Name="q9_2" Content="Амазонка" GroupName="v9"/>
+
+                <TextBlock Text="10. Самая большая страна?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q10_1" Content="Россия" GroupName="v10"/>
+                <RadioButton x:Name="q10_2" Content="Канада" GroupName="v10"/>
+            </StackPanel>
+
+            <StackPanel>
+                <TextBlock Text="11. Основной газ в атмосфере?" Margin="0,4"/>
+                <RadioButton x:Name="q11_1" Content="Азот" GroupName="v11"/>
+                <RadioButton x:Name="q11_2" Content="Кислород" GroupName="v11"/>
+
+                <TextBlock Text="12. Изобретатель лампы накаливания?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q12_1" Content="Эдисон" GroupName="v12"/>
+                <RadioButton x:Name="q12_2" Content="Тесла" GroupName="v12"/>
+
+                <TextBlock Text="13. Дней в високосном году?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q13_1" Content="365" GroupName="v13"/>
+                <RadioButton x:Name="q13_2" Content="366" GroupName="v13"/>
+
+                <TextBlock Text="14. Превращение воды в пар?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q14_1" Content="Испарение" GroupName="v14"/>
+                <RadioButton x:Name="q14_2" Content="Конденсация" GroupName="v14"/>
+
+                <TextBlock Text="15. Самый лёгкий металл?" Margin="0,10,0,4"/>
+                <RadioButton x:Name="q15_1" Content="Литий" GroupName="v15"/>
+                <RadioButton x:Name="q15_2" Content="Алюминий" GroupName="v15"/>
+            </StackPanel>
+
+        </UniformGrid>
+
+        <Button Content="Закончить" Width="200" Height="40"
+                HorizontalAlignment="Center" VerticalAlignment="Bottom"
+                Margin="0,0,0,10"
+                Click="Finish_Click"/>
+    </Grid>
+</Window>
